@@ -5,7 +5,7 @@ For this task, you will be working in the task1 module (`<project-root>/task1`).
 ___
 
 ## Outline
-We will explore the basics of a Cucumber feature specification, and run it using IDE/or and maven integration.
+We will explore the basics of a Cucumber feature specification, and run it using our IDE and Maven.
 
 #### Steps:
 
