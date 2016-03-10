@@ -6,7 +6,7 @@ Build the maven project once - navigate to `<project-root>` and run:
 
 It is assumed that you have an IDE or equivalent editor for working with Java-code. IntelliJ has especially good Cucumber support.
 
-If we somehow are offline, alle dependencies are on a usb-stick. Build using:
+If we somehow are offline, all dependencies are on a usb-stick. Build using:
 
 `mvn clean install -Dmaven.repo.local="../maven_repo"`
 
