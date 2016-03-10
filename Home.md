@@ -6,6 +6,10 @@ Build the maven project once - navigate to `<project-root>` and run:
 
 It is assumed that you have an IDE or equivalent editor for working with Java-code. IntelliJ has especially good Cucumber support.
 
+If we somehow are offline, alle dependencies are on a usb-stick. Build using:
+
+`mvn clean install -Dmaven.repo.local="../maven_repo"`
+
 ## Organization
 The workshop consists of 4 tasks. The workspace for each task is in the `src/test` directory of each module. We will add and change files in the java-source and resource directories:
 * `<task-module>/src/test/java/task`
