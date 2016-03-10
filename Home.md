@@ -1,4 +1,6 @@
 #Cucumber Workshop
+Before you even start, you might want to skim through a [[short overview of BDD and Cucumber|BDD-and-Cucumber]]. The gist: This is a workshop about the tool Cucumber - we will talk about BDD, but it is far from the focus.
+
 ## Before you start
 Build the maven project once - navigate to `<project-root>` and run:
 
