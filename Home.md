@@ -2,6 +2,9 @@
 Before you even start, you might want to skim through a [[short overview of BDD and Cucumber|BDD-and-Cucumber]]. The gist: This is a workshop about the tool Cucumber - we will talk about BDD, but it is far from the focus.
 
 ## Before you start
+Clone the workshop code at [https://github.com/snorrees/cucumber-game](https://github.com/snorrees/cucumber-game). 
+Feel free to skim the readme for additional instructions.
+
 Build the maven project once - navigate to `<project-root>` and run:
 
 `mvn clean install`
