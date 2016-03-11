@@ -4,7 +4,7 @@ For this task, you will be working with the task3 module (`<project-root>/task3`
 ## Steps
 We will:
 
-* Wire up the project with Guice depndency injection
+* Wire up the project with Guice dependency injection
 * Refactor our Step Definitions
 
 ## Glue all over
