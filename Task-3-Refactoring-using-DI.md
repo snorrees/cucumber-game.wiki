@@ -1,6 +1,12 @@
 # Refactoring
 For this task, you will be working with the task3 module (`<project-root>/task3`).
 
+## Steps
+We will:
+
+* Wire up the project with Guice depndency injection
+* Refactor our Step Definitions
+
 ## Glue all over
 Perhaps you noticed in the previous task that the WorldGlue class had somewhat low cohesion? It's doing a lot, and over time, GodGlue-like classes become hard to maintain.
 
