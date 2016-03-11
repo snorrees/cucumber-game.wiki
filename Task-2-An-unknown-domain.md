@@ -84,9 +84,9 @@ The World has a velocity system. It can be described along the following lines:
 
 > The velocity system should change the position of an entity every time the world is processed according to the following formula:
 
-> new x-position = current x-position * delta
+> new x-position = current x-position + x-velocity * delta
 
-> new y-position = current y-position * delta  
+> new y-position = current y-position + y - velocity * delta  
 
 
 **Action:** Create a Feature for the above specification
