@@ -37,7 +37,7 @@ Run the test and verify that this step is now running successfully.
 ## Data Table as List of Maps
 Next lets implement "it contains enemies with the following state:"
 
-Cucumber has inferred DataTable here, but we wont be using any of the DataTable-methods for this Step, so lets change the type to List<Map<String, String>> instead.
+Cucumber has inferred DataTable here, but we wont be using any of the DataTable-methods for this Step, so lets change the type to `List<Map<String, String>>` instead.
 
 The list will contain one map per data-row in our feature-file for this step. The keys in the map is equal to the header row of the table in the feature.
 
