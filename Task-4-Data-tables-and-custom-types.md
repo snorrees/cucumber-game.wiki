@@ -1,6 +1,15 @@
 # Data Tables and custom types
 For this task, navigate to the task4 module (`<project-root>/task4`).
 
+## Steps
+We will:
+
+* Implement the missing steps of an existing feature
+* Use Data Tables
+* Use Java 8 streams to convert input
+* Use a custom type converter
+
+## Missing Step Definitions
 We are going to create the Step Definitions required to make the `enemy-state.feature` execute successfully.
 
 Run Task4Test in your IDE, or with`-mvn test -Dtest=Task4Test`. 
