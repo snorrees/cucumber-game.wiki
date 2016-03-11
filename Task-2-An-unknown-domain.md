@@ -5,6 +5,13 @@ Navigate to the task `task2` module. It already contains some code and features:
 * Javacode: `<project-root>/task2/src/test/java/task` 
 * Resources: `<project-root>/task2/src/test/resources/task`
 
+## Steps
+In this task we will:
+* Explore existing features
+* Explore the CLI
+* Group features by tagging them
+* Create a new feature from preexisting Step Definitions
+
 ## The game domain
 In this task, we will be looking at some existing specifications for simple game. Take a look at the resource-directory. It contains a number of `.feature`-files, each containing a piece of domain specification.
 
